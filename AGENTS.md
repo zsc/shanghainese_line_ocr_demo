@@ -1,0 +1,1 @@
+line.png 是带 IPA 的沪语词典的一行（用了ipa 声调字母 / tone letters，一般都有两个，第一个是 Chao tone letters（˩˨ 但是渲染为一个），第二个是左竖杆/反向(如 ꜒ ꜓ ꜔ ꜕ ꜖的两个组合，也会渲染为一个)。例子有 tsɿ˥˧꜒ ts'y˧˥꜔꜖（不是本句））。现在主要是 ipa 声调部分识别效果不好，但ipa 声调数量很少，或许可以 opencv template matching? 再怎么和其他整合？
